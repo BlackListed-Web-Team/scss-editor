@@ -29,7 +29,7 @@ use ScssPhp\ScssPhp\OutputStyle;
 function blacklisted_compile_scss()
 {
     $scssFile = get_template_directory() . '/assets/scss/style.scss';
-    $cssFile  = get_template_directory() . '/assets/css/style.css';
+    $cssFile  = get_template_directory() . '/assets/css/compiled-scss.css';
 
     if (!file_exists($scssFile)) {
         return;
