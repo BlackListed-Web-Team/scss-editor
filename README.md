@@ -22,6 +22,10 @@ Copy all the code from that file.
 
 Paste the same code into your theme’s WordPress functions.php file.
 
+Also create a folder of scss and create style.scss file, and _variables.scss
+
+put this code into the style.scss file : **@import "variables";**
+
 Path:
 
 wp-content/themes/your-theme/functions.php
